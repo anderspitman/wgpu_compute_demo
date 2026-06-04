@@ -1,0 +1,11 @@
+[package]
+name = "wgpu_compute_demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+bytemuck = "1.25.0"
+clap = { version = "4.6.1", features = ["derive"] }
+pollster = "0.4.0"
+wgpu = "29.0.3"
